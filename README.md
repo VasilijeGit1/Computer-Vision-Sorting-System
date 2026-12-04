@@ -8,7 +8,7 @@ Object tracking: Uses a custom tracker to track objects on the conveyor belt.
 
 Instance segmentation: Uses a Google Colab-trained model on a custom dataset of 2000+ images to find object contours with improved speed and metrics.
 
-Object classification and voting: A recycling classification model (paper, glass, plastics, aluminium), also trained in Google Colab, delivers high validation accuracy (95%).
+Object classification and voting: A recycling classification model (paper, glass, plastics, aluminium), also trained in Google Colab, delivers high validation accuracy (95%) and aggregates predictions across tracked frames.
 
 Centroid calculation: After contour detection, image moments are used to calculate the center, similar to calculating the center of mass.
 
