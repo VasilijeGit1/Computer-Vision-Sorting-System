@@ -18,6 +18,16 @@ Final result: Real-time object class and 2D coordinates.
 
 
 ## Repository Files
+- `IMAGES/` - Folder containing images used in calibration script.
+- `classificationMetrics/` - Folder containing the confusion matrix and training validation metrics
+- `CLASSIFY.pt` - Classification model
+- `CVTrackingCentroid` - The main script
+- `CalData.npz` - File containing the intrinsic matrix and distortion coefficients
+- `Calibration.py` - Camera calibration script
+- `ClassificationTraining.ipynb` - Google Colab script for training a classification model
+- `SEGMENT.pt` - Segmentation model
+- `SegmentationTraining.ipynb` - Google Colab script for training a segmentation model
+- `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
 
 ## How To Run
 
