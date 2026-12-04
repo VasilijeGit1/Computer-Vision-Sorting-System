@@ -29,7 +29,5 @@ Final result: Real-time object class and 2D coordinates.
 - `SegmentationTraining.ipynb` - Google Colab script for training a segmentation model
 - `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
 
-## How To Run
-
 ## Industry Collaboration
 Developed with mentorship from an engineer at Festo Serbia to supply real-time object coordinates and material classes for a picking gripper.
