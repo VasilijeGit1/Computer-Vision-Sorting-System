@@ -1,0 +1,13 @@
+﻿
+tracker_type: botsort
+track_high_thresh: 0.45
+track_low_thresh: 0.15
+new_track_thresh: 0.70
+track_buffer: 100
+match_thresh: 0.65
+fuse_score: true
+with_reid: true
+gmc_method: sparseOptFlow
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+model: auto
