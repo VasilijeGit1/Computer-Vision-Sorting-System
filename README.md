@@ -8,7 +8,7 @@ Object tracking: Uses a custom tracker to track objects on the conveyor belt.
 
 Instance segmentation: Uses a Google Colab-trained model on a custom dataset of 2000+ images to find object contours with improved speed and metrics.
 
-Object classification and voting: A recycling classification model (paper, glass, plastics, aluminium), also trained in Google Colab, delivers high validation accuracy(95%).
+Object classification and voting: A recycling classification model (paper, glass, plastics, aluminium), also trained in Google Colab, delivers high validation accuracy (95%).
 
 Centroid calculation: After contour detection, image moments are used to calculate the center, similar to calculating the center of mass.
 
@@ -18,10 +18,10 @@ Final result: Real-time object class and 2D coordinates.
 
 
 ## Repository Files
-- `IMAGES/` - Folder containing images used in calibration script.
+- `IMAGES/` - Folder containing images used in calibration script
 - `classificationMetrics/` - Folder containing the confusion matrix and training validation metrics
 - `CLASSIFY.pt` - Classification model
-- `CVTrackingCentroid` - The main script
+- `CVTrackingCentroid.py` - The main script
 - `CalData.npz` - File containing the intrinsic matrix and distortion coefficients
 - `Calibration.py` - Camera calibration script
 - `ClassificationTraining.ipynb` - Google Colab script for training a classification model
