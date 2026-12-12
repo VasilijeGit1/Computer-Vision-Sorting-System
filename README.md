@@ -28,7 +28,7 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 - `classificationMetrics/` - Folder containing the confusion matrix and training validation metrics
 - `CLASSIFY.pt` - Classification model
 - `CVTrackingCentroid.py` - The main script
-- `CalData.npz` - File containing the intrinsic matrix and distortion coefficients
+- `CalibData.npz` - File containing the intrinsic matrix and distortion coefficients
 - `Calibration.py` - Camera calibration script
 - `ClassificationTraining.ipynb` - Google Colab script for training a classification model
 - `SEGMENT.pt` - Segmentation model
