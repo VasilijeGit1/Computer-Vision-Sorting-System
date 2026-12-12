@@ -1,4 +1,3 @@
-
 https://github.com/user-attachments/assets/75f8d754-f64c-40e1-96b9-06030aa77a24
 
 https://github.com/user-attachments/assets/b09e7748-ebf3-4d76-b492-76bec5d61412
@@ -6,7 +5,7 @@ https://github.com/user-attachments/assets/b09e7748-ebf3-4d76-b492-76bec5d61412
 # Computer Vision Sorting System
 
 ## What It Does
-It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, and uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates.
+It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object. 
 
 ## How It Works
 Object tracking: Uses a custom tracker to track objects on the conveyor belt.
@@ -17,9 +16,11 @@ Object classification and voting: A recycling classification model (paper, glass
 
 Centroid calculation: After contour detection, image moments are used to calculate the center, similar to calculating the center of mass.
 
-Camera calibration and homography matrix: The script extracts optical distortion parameters using checkerboard images. The main script then uses this data along with 4 points of known pixel and millimeter coordinates to compute a 3x3 matrix that transforms image coordinates into physical ones. 
+Camera calibration and homography matrix: The script extracts optical distortion parameters using checkerboard images. The main script then uses this data along with 4 points of known pixel and millimeter coordinates to compute a 3x3 matrix that transforms image coordinates into physical ones.
 
-Final result: Real-time object class and 2D coordinates. 
+Conveyor velocity estimation: The script uses a standard velocity formula and the lowest point of the tracked object to estimate the conveyor velocity (mm/s). 
+
+Final result: Real-time object class, 2D coordinates, and conveyor velocity. 
 
 
 ## Repository Files
