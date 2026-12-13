@@ -141,7 +141,6 @@ while True:
         for mask, box in zip(result.masks.xy, result.boxes):
             if mask is None or box.id is None:
                 continue
-            #Finding contours by using a binary mask to distinguish objects
             contour = np.array(mask, dtype=np.int32)
             PixPoint = FindCenter(height, width, contour)
             if PixPoint is None:
