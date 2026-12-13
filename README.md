@@ -31,6 +31,8 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 - `CalibData.npz` - File containing the intrinsic matrix and distortion coefficients
 - `Calibration.py` - Camera calibration script
 - `ClassificationTraining.ipynb` - Google Colab script for training a classification model
+- `FinalVersion` - Link towards the final version
+- `FirstVersion` - Link towards the first version containing a resolution mismatch
 - `SEGMENT.pt` - Segmentation model
 - `SegmentationTraining.ipynb` - Google Colab script for training a segmentation model
 - `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
