@@ -5,7 +5,7 @@ https://github.com/user-attachments/assets/b09e7748-ebf3-4d76-b492-76bec5d61412
 # Computer Vision Sorting System
 
 ## What It Does
-It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object. 
+It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object (the real velocity in FullSystemRecording.mp4 is 93 mm/s). 
 
 ## How It Works
 Object tracking: Uses a custom tracker to track objects on the conveyor belt.
