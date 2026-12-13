@@ -32,7 +32,7 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 - `Calibration.py` - Camera calibration script
 - `ClassificationTraining.ipynb` - Google Colab script for training a classification model
 - `FinalVersion` - Link towards the final version (FullSystemRecording.mp4)
-- `FirstVersion` - Link towards the first version containing a resolution mismatch (demo1)
+- `FirstVersion` - Link towards the first version containing a resolution mismatch (demo1.mp4)
 - `SEGMENT.pt` - Segmentation model
 - `SegmentationTraining.ipynb` - Google Colab script for training a segmentation model
 - `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
