@@ -1,1 +1,2 @@
-The first version demo can be seen at the beginning of README file. Or just go to: https://github.com/user-attachments/assets/75f8d754-f64c-40e1-96b9-06030aa77a24
+The first version demo can be seen at the beginning of the README file. Or just go to: https://github.com/user-attachments/assets/75f8d754-f64c-40e1-96b9-06030aa77a24
+There is a resolution mismatch because the points for homography were chosen at a much higher resolution than the video was displayed in.
