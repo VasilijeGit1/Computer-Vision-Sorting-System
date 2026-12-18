@@ -47,4 +47,4 @@ Developed with mentorship from an engineer at Festo Serbia to supply real-time o
 ## Versions
 - **FirstVersion:** Without velocity estimation, containing a resolution mismatch
 - **FinalVersion:** With velocity estimation and resolution mismatch corrected
-- **MITMakerPortfolio:** Final summary of the project
+- **MITMakerPortfolio-compressed:** Final summary of the project
