@@ -45,5 +45,6 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 Developed with mentorship from an engineer at Festo Serbia to supply real-time object coordinates and material classes for a picking gripper.
 
 ## Versions
-- **FirstVersion:** Without velocity estimation
-- **FinalVersion:** With velocity estimation
+- **FirstVersion:** Without velocity estimation, containing a resolution mismatch
+- **FinalVersion:** With velocity estimation and resolution mismatch corrected
+- **MITMakerPortfolio:** Final summary of the project
