@@ -20,7 +20,7 @@ Object classification and voting: A recycling classification model (paper, glass
 
 Centroid calculation: After contour detection, image moments are used to calculate the center, similar to calculating the center of mass.
 
-Camera calibration and homography matrix: The script extracts optical distortion parameters using checkerboard images. The main script then uses this data along with 4 points of known pixel and millimeter coordinates to compute a 3x3 matrix that transforms image coordinates into physical ones.
+Camera calibration and homography matrix: The script extracts optical distortion parameters using checkerboard images, achieving a 0.261 px mean reprojection error. The main script then undistorts image points using this data along with 4 points of known pixel and millimeter coordinates to compute a 3x3 matrix that transforms image coordinates into physical ones.
 
 Conveyor velocity estimation: The script uses a standard velocity formula and the lowest point of the tracked object to estimate the conveyor velocity (mm/s). 
 
@@ -29,6 +29,7 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 
 ## Repository Files
 - `IMAGES/` - Folder containing images used in calibration script
+- `OutputIMAGES/` - Folder containing calibration outputs
 - `classificationMetrics/` - Folder containing the confusion matrix and training validation metrics
 - `CLASSIFY.pt` - Classification model
 - `CVTrackingCentroid.py` - The main script
@@ -37,6 +38,7 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 - `ClassificationTraining.ipynb` - Google Colab script for training a classification model
 - `FinalVersion` - Link towards the final version (FullSystemRecording.mp4)
 - `FirstVersion` - Link towards the first version containing a resolution mismatch (demo1.mp4)
+- `MITMakerPortfolio` - Link towards the project overview video
 - `SEGMENT.pt` - Segmentation model
 - `SegmentationTraining.ipynb` - Google Colab script for training a segmentation model
 - `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
