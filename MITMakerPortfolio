@@ -1,2 +1,2 @@
 MITMakerPortfolio video can be seen at the beginning of the README file, or just go to: https://github.com/user-attachments/assets/daf52d69-1a7b-48c0-8c30-8ed879427f4b
-
+Note: The lowest point is used to calculate the velocity, not the object's center. This is because the object's center behaves unpredictably when the whole item isn't visible in the feed.
