@@ -7,6 +7,7 @@ https://github.com/user-attachments/assets/b09e7748-ebf3-4d76-b492-76bec5d61412
 https://github.com/user-attachments/assets/daf52d69-1a7b-48c0-8c30-8ed879427f4b
 ## Festo's XYZ System
 <img width="1200" height="1600" alt="XYZ_IMG1" src="https://github.com/user-attachments/assets/dc4af9d4-681a-4b62-accb-6c0fbe21ccc3" />
+
 ## Festo's Gripper
 <img width="1600" height="1200" alt="XYZ_IMG2" src="https://github.com/user-attachments/assets/697cd655-c198-4d6f-9ff7-f2faab072429" />
 # Computer Vision Sorting System
