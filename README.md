@@ -66,7 +66,7 @@ Choosing the points for defining the matrix is done by placing objects of differ
 ```math
 \frac{H_{cam} - Z}{H_{cam}} = \frac{X_{true}}{X_{belt}}
 ```
-The output would be the height of the object and corrected coordinates.
+* **The output would be the height of the object and corrected coordinates.**
 
 ## Repository Files
 - `IMAGES/` - Folder containing images used in calibration script
