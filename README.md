@@ -64,8 +64,8 @@ Choosing the points for defining the matrix is done by placing objects of differ
 
 * **Similarity of Triangles:** We know the value of Xbelt, we get that value when we consider our passing item to be a 2D object (laying completely flat on the belt, H = 0). The actual X-coordinate of the object is found by using the similarity of triangles in the image:
    $$
-\frac{H_{\text{cam}} - Z}{H_{\text{cam}}} = \frac{X_{\text{true}}}{X_{\text{belt}}}
-$$
+   \frac{H_{\text{cam}} - Z}{H_{\text{cam}}} = \frac{X_{\text{true}}}{X_{\text{belt}}}
+   $$
 
 
 
