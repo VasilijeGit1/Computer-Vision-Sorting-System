@@ -19,5 +19,5 @@ Projecting a laser line across the conveyor belt at a known angle makes it possi
 
 
 * **How It Works:** A line laser is mounted at an acute angle relative to the belt. As an object moves along the belt, the laser line shifts across its top surface proportionally to the height (the ratio of the shift length and the height is equal to the tangent of angle $\theta$ from the image).
-* **How Does the Pixel to mm Transformation Work Here:** A standard planar homography is used, but the plane isn't the one of the conveyor, it's the laser plane.
+* **How Does the Pixel to mm Transformation Work Here:** A standard planar homography is used, but the plane isn't the one of the conveyor, but the laser plane.
 
