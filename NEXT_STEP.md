@@ -1,7 +1,7 @@
 # Next Step: Height Estimation
 
-## Current Problem & Plans for Solutions
-The current pipeline uses planar homography to map pixel coordinates onto a flat plane, finding 2D physical coordinates, conveyor velocity, and object classes. 
+## Current Problem & Plans
+The current pipeline uses planar homography to map pixel coordinates onto a flat plane, finding 2D mm coordinates. 
 
 However, real items vary in height, creating two problems for the actuator:
 1. **Parallax Error:** Because planar homography assumes $Z = 0$, the elevated surface of an object throws off the 2D coordinates.
