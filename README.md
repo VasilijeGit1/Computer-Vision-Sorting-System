@@ -45,6 +45,7 @@ Final result: Real-time object class, 2D coordinates, and conveyor velocity.
 - `FinalVersion` - Link towards the final version (FullSystemRecording.mp4)
 - `FirstVersion` - Link towards the first version containing a resolution mismatch (demo1.mp4)
 - `MITMakerPortfolio` - Link towards the project overview video
+- `NEXT_STEP.md` - The plan to solve the parallax error
 - `SEGMENT.pt` - Segmentation model
 - `SegmentationTraining.ipynb` - Google Colab script for training a segmentation model
 - `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
