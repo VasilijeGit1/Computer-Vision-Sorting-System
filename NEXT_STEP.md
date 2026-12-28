@@ -1,11 +1,11 @@
-# Next Steps: 3D Localization & Height Estimation
+# Next Step: Height Estimation
 
 ## Current Problem & Plans for Solutions
-The current pipeline uses planar homography to map pixel coordinates onto a single flat plane, outputting 2D physical coordinates, conveyor velocity, and object classes. 
+The current pipeline uses planar homography to map pixel coordinates onto a flat plane, finding 2D physical coordinates, conveyor velocity, and object classes. 
 
 However, real items vary in height, creating two problems for the actuator:
-1. **Perspective Parallax Error:** Because planar homography assumes $Z = 0$, the elevated top surface of a taller object projects outward from the camera's optical center, introducing systematic $(X, Y)$ localization offset.
-2. **Blind $Z$-Axis Actuation:** Without height data, the gripper cannot adjust its vertical approach depth—risking collisions with tall items (like bottles or cans) or missed grasps on flat items (like flattened cardboard).
+1. **Parallax Error:** Because planar homography assumes $Z = 0$, the elevated surface of an object throws off the 2D coordinates.
+2. **Approach Height:** Without knowing the height, the XYZ system doesn't know how low to drop, resulting in collisions or empty grabs.
 
 **Solution Plan:** To upgrade the system from 2D planar tracking to full 3D localization $(X, Y, Z)$, the next development phase will integrate an active height-sensing modality and use the measured $Z$-value to dynamically correct parallax offset in the $(X, Y)$ coordinates. Below are the two candidate approaches under evaluation.
 
