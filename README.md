@@ -63,8 +63,10 @@ Choosing the points for defining the matrix is done by placing objects of differ
 <img width="1248" height="832" alt="Parallax Correction" src="https://github.com/user-attachments/assets/4150e192-1463-4688-9b5a-c5010df1bb6b" />
 
 * **Similarity of Triangles:** We know the value of Xbelt, we get that value when we consider our passing item to be a 2D object (laying completely flat on the belt, H = 0). The actual X-coordinate of the object is found by using the similarity of triangles in the image:
-   ```math
-\(\frac{H_{\text{cam}} - Z}{H_{\text{cam}}} = \frac{X_{\text{true}}}{X_{\text{belt}}} \%\%\)MAGIT_PARSER_PROTECT%%```
+$$
+\frac{H_{\text{cam}} - Z}{H_{\text{cam}}} = \frac{X_{\text{true}}}{X_{\text{belt}}}
+$$
+
 
 
 
