@@ -18,7 +18,7 @@ Projecting a laser line across the conveyor belt at a known angle makes it possi
 <img width="1493" height="640" alt="LaserTriangulation" src="https://github.com/user-attachments/assets/91413fdb-6e8a-44f6-a7da-8d6d9f9b00b7" />
 
 
-* **How It Works:** A line laser is mounted at an acute angle relative to the belt. As an object moves along the belt, the laser line shifts across its top surface proportionally to the height (the ratio of the shift length and the height is equal to the tangent of angle *\(\theta \)* from the image).
+* **How It Works:** A line laser is mounted at an acute angle relative to the belt. As an object moves along the belt, the laser line shifts across its top surface proportionally to the height (the ratio of the shift length and the height is equal to the tangent of angle $\theta$ from the image).
 * **Advantages:** High sub-millimeter vertical precision and fast line-scan frame rates well suited for continuous conveyor motion.
 * **Engineering Challenges to Address:** Requires optical bandpass filtering to isolate the laser wavelength from ambient factory lighting, plus handling specular reflections or refraction on transparent glass and shiny aluminum cans.
 
