@@ -7,7 +7,7 @@ However, real items vary in height, creating two problems for the actuator:
 1. **Parallax Error:** Because planar homography assumes $Z = 0$, the elevated surface of an object throws off the 2D coordinates.
 2. **Approach Height:** Without knowing the height, the XYZ system doesn't know how low to drop, resulting in collisions or empty grabs.
 
-**Solution Plan:** To upgrade the system from 2D planar tracking to full 3D localization $(X, Y, Z)$, the next development phase will integrate an active height-sensing modality and use the measured $Z$-value to dynamically correct parallax offset in the $(X, Y)$ coordinates. Below are the two candidate approaches under evaluation.
+**Solution Plan:** To upgrade the tracking from 2D to 3D, the next development phase will integrate an active height-sensing modality and use the measured $Z$-value to dynamically correct parallax offset in the $(X, Y)$ coordinates. Below are the two candidate approaches under evaluation.
 
 ---
 
