@@ -66,7 +66,7 @@ Choosing the points for defining the matrix is done by placing objects of differ
 ```math
 \frac{H_{cam} - Z}{H_{cam}} = \frac{X_{true}}{X_{belt}}
 ```
-   This approach is necessary for the Y axis as well.
+* **This approach is necessary for the Y axis as well.**
 * **The output is the height of the object and corrected coordinates.**
 
 ## Repository Files
