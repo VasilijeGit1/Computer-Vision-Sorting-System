@@ -1,3 +1,4 @@
+# Computer Vision Sorting System
 
 ## First Version (Wrong Coordinates; Resolution Mismatch Between the Feed and Image Used for Homography)
 https://github.com/user-attachments/assets/75f8d754-f64c-40e1-96b9-06030aa77a24
@@ -12,7 +13,6 @@ https://github.com/user-attachments/assets/daf52d69-1a7b-48c0-8c30-8ed879427f4b
 ## Festo's Gripper
 <img width="1600" height="1200" alt="XYZ_IMG2" src="https://github.com/user-attachments/assets/697cd655-c198-4d6f-9ff7-f2faab072429" />
 
-# Computer Vision Sorting System
 
 ## What It Does
 It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object (the real velocity in FullSystemRecording.mp4 and the stress-test part of the main video is **around 93 mm/s**).
