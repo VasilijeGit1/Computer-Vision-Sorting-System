@@ -1,5 +1,5 @@
 
-## First Version (Wrong Coordinates; Resolution Mismatch Between the Feed and Image Used For Homography)
+## First Version (Wrong Coordinates; Resolution Mismatch Between the Feed and Image Used for Homography)
 https://github.com/user-attachments/assets/75f8d754-f64c-40e1-96b9-06030aa77a24
 ## System in Real Time (With Corrected Coordinates and Velocity Added)
 https://github.com/user-attachments/assets/b09e7748-ebf3-4d76-b492-76bec5d61412
@@ -46,25 +46,25 @@ Real items vary in height, causing two problems for the actuator:
 ---
 
 ## Plan: Laser Triangulation
-If I project a laser line across the conveyor belt at a known angle I can measure the height of objects as they pass underneath.
+If I project a laser line across the conveyor belt at a known angle, I can measure the height of objects as they pass underneath.
 
 ## Step 1: Finding Object Height
 
 ## Geometric setup (AI-generated)
 <img width="1493" height="640" alt="LaserTriangulation" src="https://github.com/user-attachments/assets/e46bce13-2ecf-4aba-91fe-9c06e0ae10bb" />
 
-* **How It Works:** A line laser is mounted at an angle to the belt. As an object moves along the belt, the laser line shifts across the laser plane. Since we know $\theta$ we could calculate the height if we had the mm length of that shift. We'll use a homography to map pixels to coordinates on the laser plane. To find the matrix, I'll place objects of known heights under the laser. Then, we measure the coordinates of those points on the conveyor belt and do some simple trigonometry to turn them into laser plane coordinates. This homography is later used to measure those shifts in millimeters.
+* **How It Works:** A line laser is mounted at an angle to the belt. As an object moves along the belt, the laser line shifts across the laser plane. Since we know $\theta$, we could calculate the height if we had the mm length of that shift. We'll use a homography to map pixels to coordinates on the laser plane. To find the matrix, I'll place objects of known heights under the laser. Then, we measure the coordinates of those points on the conveyor belt and do some simple trigonometry to turn them into laser plane coordinates. This homography is later used to measure those shifts in millimeters.
 
 ## Step 2: Removing Parallax Error
 
 ## Geometric setup (AI-generated)
 <img width="1248" height="832" alt="Parallax Correction" src="https://github.com/user-attachments/assets/4150e192-1463-4688-9b5a-c5010df1bb6b" />
 
-* **Similarity of Triangles:** We know the value of Xbelt. We get that value when we consider our passing item to be a 2D object (laying completely flat on the belt). The actual X-coordinate of the object is found by using the similarity of triangles in the image:
+* **Similarity of Triangles:** We know the value of $X_{belt}$. We get that value when we consider our passing item to be a 2D object (laying completely flat on the belt). The actual X-coordinate of the object is found by using the similarity of triangles in the image:
 ```math
 \frac{H_{cam} - Z}{H_{cam}} = \frac{X_{true}}{X_{belt}}
 ```
-* **The same correction applies to the Y axis**
+* **The same correction applies to the Y axis.**
 * **The output is the height of the object and corrected coordinates.**
 
 ## Repository Files
