@@ -15,18 +15,18 @@ https://github.com/user-attachments/assets/daf52d69-1a7b-48c0-8c30-8ed879427f4b
 # Computer Vision Sorting System
 
 ## What It Does
-It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object (the real velocity in FullSystemRecording.mp4 and the stress-test part of the main video is 93 mm/s). 
+It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object (the real velocity in FullSystemRecording.mp4 and the stress-test part of the main video is **93 mm/s**). 
 
 ## How It Works
 Object tracking: Uses a custom tracker to track objects on the conveyor belt.
 
-Instance segmentation: Uses a Google Colab-trained model on a custom dataset of 2000+ images to find object contours with improved speed and metrics.
+Instance segmentation: Uses a Google Colab-trained model on a custom dataset of **2000+** images to find object contours with improved speed and metrics.
 
-Object classification and voting: A recycling classification model (paper, glass, plastics, aluminium), also trained in Google Colab, delivers high validation accuracy (95%) and aggregates predictions across tracked frames.
+Object classification and voting: A recycling classification model (paper, glass, plastics, aluminium), also trained in Google Colab, delivers high validation accuracy **(95%)** and aggregates predictions across tracked frames.
 
 Centroid calculation: After contour detection, image moments are used to calculate the center, similar to calculating the center of mass.
 
-Camera calibration and homography matrix: The script extracts optical distortion parameters using checkerboard images, achieving a 0.261 px mean reprojection error. The main script then undistorts image points using this data along with 4 points of known pixel and millimeter coordinates to compute a 3x3 matrix that transforms image coordinates into physical ones.
+Camera calibration and homography matrix: The script extracts optical distortion parameters using checkerboard images, achieving a **0.261** px mean reprojection error. The main script then undistorts image points using this data along with 4 points of known pixel and millimeter coordinates to compute a 3x3 matrix that transforms image coordinates into physical ones.
 
 Conveyor velocity estimation: The script uses a standard velocity formula and the lowest point of the tracked object to estimate the conveyor velocity (mm/s). 
 
