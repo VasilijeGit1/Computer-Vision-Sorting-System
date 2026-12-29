@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/daf52d69-1a7b-48c0-8c30-8ed879427f4b
 # Computer Vision Sorting System
 
 ## What It Does
-It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object (the real velocity in FullSystemRecording.mp4 and the stress-test part of the main video is **around 93 mm/s**). 
+It tracks objects moving on the conveyor belt, performs instance segmentation with a custom-trained model, classifies the objects with another custom-trained model, calculates the center of the object using its contours, uses a camera calibration file when computing a homography matrix to extract the object's physical coordinates, and estimates the velocity of the conveyor belt using the lowest point of the tracked object (the real velocity in FullSystemRecording.mp4 and the stress-test part of the main video is **around 93 mm/s**).
 
 ## How It Works
 Object tracking: Uses a custom tracker to track objects on the conveyor belt.
@@ -31,6 +31,14 @@ Camera calibration and homography matrix: The script extracts optical distortion
 Conveyor velocity estimation: The script uses a standard velocity formula and the lowest point of the tracked object to estimate the conveyor velocity (mm/s). 
 
 Final result: Real-time object class, 2D coordinates, and conveyor velocity. 
+
+## Key Metrics
+
+**Classification Accuracy**: 95% across 4 classes (paper, glass, plastics, aluminium)
+**Camera Calibration Error**: 0.261 px mean reprojection error
+**Dataset Size**: 2000+ labeled images (before augmentations)
+**Brightness Augmentations**: ± 20%
+**Belt Velocity**: Approximately 93mm/s
 
 # Next Step: Estimating Height
 
@@ -84,7 +92,7 @@ If I project a laser line across the conveyor belt at a known angle, I can measu
 - `customTracker.yaml` - Custom tracker with appearance Re-Identification and an increased memory buffer
 
 ## Industry Collaboration
-Developed with mentorship from an engineer at Festo Serbia to supply real-time object coordinates and material classes for a picking gripper.
+Developed with mentorship from an engineer at Festo Serbia to supply real-time object coordinates and material classes for a picking system.
 
 ## Versions
 - **FirstVersion:** Without velocity estimation, containing a resolution mismatch
