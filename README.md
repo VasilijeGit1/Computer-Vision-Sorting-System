@@ -51,7 +51,7 @@ Projecting a laser line across the conveyor belt at a known angle makes it possi
 ## Step 1: Finding Object Height
 
 ## The Geometry (AI Generated Image)
-<img width="1493" height="640" alt="LaserTriangulation" src="https://github.com/user-attachments/assets/91413fdb-6e8a-44f6-a7da-8d6d9f9b00b7" />
+<img width="1493" height="640" alt="LaserTriangulation" src="https://github.com/user-attachments/assets/e46bce13-2ecf-4aba-91fe-9c06e0ae10bb" />
 
 * **How It Works:** A line laser is mounted at an angle to the belt. As an object moves along the belt, the laser line shifts across the laser plane. Since we know $\theta$ we could calculate the height if we had the mm length of the laser line shift along the laser plane. That's where homography is needed, so we must choose a specific plane.
 * **How Does the Pixel to mm Transformation Work Here:** A standard planar homography is used, but the plane isn't the one of the conveyor, but the laser plane.
