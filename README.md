@@ -33,12 +33,11 @@ Conveyor velocity estimation: The script uses a standard velocity formula and th
 Final result: Real-time object class, 2D coordinates, and conveyor velocity. 
 
 ## Key Metrics
-
-**Classification Accuracy**: 95% across 4 classes (paper, glass, plastics, aluminium)
-**Camera Calibration Error**: 0.261 px mean reprojection error
-**Dataset Size**: 2000+ labeled images (before augmentations)
-**Brightness Augmentations**: ± 20%
-**Belt Velocity**: Approximately 93mm/s
+* **Classification Accuracy**: 95% across 4 classes (paper, glass, plastics, aluminium)
+* **Camera Calibration Error**: 0.261 px mean reprojection error
+* **Dataset Size**: 2000+ labeled images (before augmentations)
+* **Brightness Augmentations**: ± 20%
+* **Belt Velocity**: Approximately 93mm/s
 
 # Next Step: Estimating Height
 
